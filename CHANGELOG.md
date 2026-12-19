@@ -3,6 +3,18 @@
 Versions follow MAJOR.MINOR.PATCH. Each release also has a build number that
 only goes up; that's what the updater compares.
 
+## 0.5.11 — 2026-12-19
+
+- **Fix: live radio on speakers.** KEXP retired the stream the app sent to
+  speakers; it now uses the new, higher-quality one (320k).
+- **Fix: archive playback and downloads.** KEXP’s archive moved to higher
+  quality in mid-December, which threw off where shows start on speakers and
+  what got downloaded. The app now reads each recording’s own quality, so old
+  and new shows both work. New downloads are about 2.5 times larger.
+- KEXP’s archive has had gaps since December 17. A show with no recording now
+  says so, in the Archive list as well as on Radio, and a recording that starts
+  a few minutes late plays from where it begins.
+
 ## 0.5.10 — 2026-11-02
 
 - **Downloads keep their artwork:** album covers and show and host photos are

@@ -5,6 +5,20 @@
     <link>https://github.com/samatsea/kexp-cast-releases</link>
     <description>Updates for KEXP Cast</description>
     <item>
+      <title>KEXP Cast 0.5.11</title>
+      <link>https://github.com/samatsea/kexp-cast-releases/releases/tag/v0.5.11</link>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.5.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 19 Dec 2026 18:43:03 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;Fix: live radio on speakers.** KEXP retired the stream the app sent to speakers; it now uses the new, higher-quality one (320k).&lt;/li&gt;
+&lt;li&gt;Fix: archive playback and downloads.** KEXP’s archive moved to higher quality in mid-December, which threw off where shows start on speakers and what got downloaded. The app now reads each recording’s own quality, so old and new shows both work. New downloads are about 2.5 times larger.&lt;/li&gt;
+&lt;li&gt;KEXP’s archive has had gaps since December 17. A show with no recording now says so, in the Archive list as well as on Radio, and a recording that starts a few minutes late plays from where it begins.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/samatsea/kexp-cast-releases/releases/download/v0.5.11/KEXP-Cast-0.5.11.zip" sparkle:edSignature="AdEv7qkTIY90LaxVevICyfvAegCgk06IEUOtZ2+tlhXyAb77z9nJVLVsencE4Gt9STHOh+/qgk4nz7F2cdHvAA==" length="3941432" type="application/octet-stream" />
+    </item>
+    <item>
       <title>KEXP Cast 0.5.10</title>
       <link>https://github.com/samatsea/kexp-cast-releases/releases/tag/v0.5.10</link>
       <sparkle:version>22</sparkle:version>
