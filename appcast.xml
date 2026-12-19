@@ -5,6 +5,18 @@
     <link>https://github.com/samatsea/kexp-cast-releases</link>
     <description>Updates for KEXP Cast</description>
     <item>
+      <title>KEXP Cast 0.5.12</title>
+      <link>https://github.com/samatsea/kexp-cast-releases/releases/tag/v0.5.12</link>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.5.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 19 Dec 2026 19:21:51 GMT</pubDate>
+      <description>&lt;ul&gt;
+&lt;li&gt;Fix:** the speaker menu no longer shifts, cuts off long room names or shows gray strips when it finishes looking for speakers.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/samatsea/kexp-cast-releases/releases/download/v0.5.12/KEXP-Cast-0.5.12.zip" sparkle:edSignature="hNbN6HEfCSZ+dmcr4su0Zcco9Owu5QIck3/R6ZPuh71Pf41uCePRBGinpW0sQ/anPcFvYZQjYuPutVVJXoSzCQ==" length="3956673" type="application/octet-stream" />
+    </item>
+    <item>
       <title>KEXP Cast 0.5.11</title>
       <link>https://github.com/samatsea/kexp-cast-releases/releases/tag/v0.5.11</link>
       <sparkle:version>23</sparkle:version>

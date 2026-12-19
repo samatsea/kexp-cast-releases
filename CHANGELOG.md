@@ -3,6 +3,11 @@
 Versions follow MAJOR.MINOR.PATCH. Each release also has a build number that
 only goes up; that's what the updater compares.
 
+## 0.5.12 — 2026-12-19
+
+- **Fix:** the speaker menu no longer shifts, cuts off long room names or shows
+  gray strips when it finishes looking for speakers.
+
 ## 0.5.11 — 2026-12-19
 
 - **Fix: live radio on speakers.** KEXP retired the stream the app sent to
